@@ -344,9 +344,8 @@ def page(pg):
         {"@type":"ListItem","position":1,"name":"Leibinger Dental Türkiye","item":SITE+'/'},
         {"@type":"ListItem","position":2,"name":pg['nav'],"item":url}]},
       {"@context":"https://schema.org","@type":"ItemList","name":pg['h1']+' '+pg['h1em'],"itemListElement":[
-        {"@type":"ListItem","position":i+1,"item":{"@type":"Product","name":p['name'],"sku":model(p) or None,
-          "brand":{"@type":"Brand","name":"Otto Leibinger"},"image":IMG+p['img'] if p['img'] else None,
-          "url":f'{KD}/urun/{p["slug"]}',"countryOfOrigin":"DE"}} for i, p in enumerate(prods)]},
+        {"@type":"ListItem","position":i+1,"name":p['name'],
+          "url":f'{KD}/urun/{p["slug"]}'} for i, p in enumerate(prods)]},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
         {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in pg['faq']]},
     ]
