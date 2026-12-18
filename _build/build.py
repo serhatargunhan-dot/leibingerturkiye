@@ -29,7 +29,7 @@ PAGES = [
  dict(
   slug='davye', menu=True, nav='Davye',
   title='Davye Çeşitleri ve Numaraları | Alman Menşeli Leibinger Davyeler',
-  desc='Alman menşeli Otto Leibinger davyeler: üst ve alt çene davyeleri, kök davyeleri, çocuk davye seti. Davye numaraları ve kullanım alanları. Türkiye resmî distribütörü Kristal Diş Deposu.',
+  desc='Alman menşeli Leibinger davyeler: üst ve alt büyük azı, küçük azı, yirmi yaş ve kök davyeleri, çocuk seti. Davye numaraları ve kullanım alanları.',
   h1='Davye', h1em='çeşitleri', eyebrow='Diş çekim davyeleri · İngiliz tipi',
   hero='/img/20210708_Leibinger_0046.webp',
   lead='Leibinger davyeleri Almanya, Mühlheim\'da paslanmaz cerrahi çelikten üretilir. Yetişkin ve çocuk davyeleri İngiliz tipi (English pattern) formdadır; her model belirli bir diş grubuna ve çeneye göre şekillendirilmiştir.',
