@@ -134,8 +134,8 @@ PAGES = [
  ),
  dict(
   slug='ortodonti-pensi', nav='Ortodonti', menu=True,
-  title='Ortodonti Pensleri | Distal Uç Kesici, Tel Bükme, Aligner | Leibinger',
-  desc='Alman menşeli Leibinger ortodonti pensleri: distal uç kesici, ligatür kesici, tel bükme pensleri, aligner pensleri. TC (tungsten karbid) uçlu kesiciler.',
+  title='Ortodontik Pens Çeşitleri | Distal Cutter, Tel Bükme | Leibinger',
+  desc='Alman menşeli Leibinger ortodontik pensler: distal uç kesici (distal cutter), ligatür kesici, tel bükme ve aligner pensleri. TC (tungsten karbid) uçlu kesiciler.',
   h1='Ortodonti', h1em='pensleri', eyebrow='Ortodonti · Tel kesme ve bükme · Aligner',
   hero='/img/20210708_Leibinger_0055.webp',
   lead='Leibinger ortodonti pensleri tel bükme, tel ve ligatür kesme ile aligner (şeffaf plak) işlemleri için Almanya\'da üretilir. Kesicilerin TC versiyonlarında kesici kenarlarda tungsten karbid kullanılır.',
